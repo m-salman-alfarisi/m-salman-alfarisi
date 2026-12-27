@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Muhammad Salman Alfarisi - Turning ideas into working apps, interactive media, and games">
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="52%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#111c33" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="82%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="60%" stop-color="#6366f1" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="92%" cy="86%" r="32%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="gridDark" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#93c5fd" stroke-opacity="0.065" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bgDark)" />
+  <rect width="1200" height="320" rx="18" fill="url(#gridDark)" />
+  <rect width="1200" height="320" rx="18" fill="url(#glowBlue)" />
+  <rect width="1200" height="320" rx="18" fill="url(#glowGreen)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="17.5" fill="none" stroke="#30363d" stroke-width="1.5" />
+
+  <!-- Decorative geometric eclipse & mountain lines -->
+  <g transform="translate(860, 160)" opacity="0.92">
+    <circle cx="80" cy="-10" r="108" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 8" />
+    <circle cx="80" cy="-10" r="78" fill="#0d1322" stroke="url(#accentLine)" stroke-width="2.5" />
+    <circle cx="80" cy="-10" r="52" fill="#090d16" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1.5" />
+    <path d="M -30 42 Q 72 -48 190 -24" fill="none" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round" opacity="0.78" />
+    <path d="M -12 58 Q 86 -26 184 0" fill="none" stroke="#38bdf8" stroke-width="1.75" stroke-linecap="round" opacity="0.6" />
+    <circle cx="152" cy="-42" r="5" fill="#34d399" />
+    <circle cx="-18" cy="-58" r="3.5" fill="#818cf8" opacity="0.85" />
+    <circle cx="182" cy="48" r="3" fill="#38bdf8" opacity="0.75" />
+  </g>
+
+  <!-- Subtle top accent bar -->
+  <rect x="64" y="54" width="64" height="4" rx="2" fill="url(#accentLine)" />
+
+  <!-- Location / Builder pill -->
+  <rect x="64" y="76" width="236" height="32" rx="16" fill="#1e293b" fill-opacity="0.85" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1" />
+  <circle cx="84" cy="92" r="4.5" fill="#34d399" />
+  <text x="98" y="97" fill="#bae6fd" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Palembang, ID  ·  Builder</text>
+
+  <!-- Headline -->
+  <text x="64" y="168" fill="#f8fafc" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="700" letter-spacing="-0.8">Muhammad Salman Alfarisi</text>
+
+  <!-- Subtitle -->
+  <text x="64" y="212" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="400">Turning ideas into working apps, interactive media &amp; games.</text>
+
+  <!-- Subtle vibe tagline -->
+  <text x="64" y="256" fill="#7dd3fc" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500" opacity="0.92">Building through curiosity, design intuition &amp; AI-assisted workflows</text>
+</svg>

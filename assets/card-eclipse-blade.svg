@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 280" width="580" height="280" role="img" aria-label="eclipse-blade - Fast-paced hack-and-slash action game with procedural audio">
+  <defs>
+    <linearGradient id="bgEcl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090d" />
+      <stop offset="100%" stop-color="#1a1026" />
+    </linearGradient>
+    <radialGradient id="eclipseRing" cx="55%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.58" />
+      <stop offset="40%" stop-color="#6366f1" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#09090d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="slashGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.1" />
+      <stop offset="55%" stop-color="#f8fafc" stop-opacity="0.98" />
+      <stop offset="100%" stop-color="#fda4af" stop-opacity="0.85" />
+    </linearGradient>
+  </defs>
+
+  <rect width="580" height="280" rx="16" fill="url(#bgEcl)" />
+  <rect x="0.75" y="0.75" width="578.5" height="278.5" rx="15.5" fill="none" stroke="#3b264d" stroke-width="1.5" />
+
+  <!-- Stylized eclipse artwork frame -->
+  <g transform="translate(26, 22)">
+    <rect width="528" height="148" rx="10" fill="#07070b" stroke="#3a2748" stroke-width="1.2" />
+    <rect width="528" height="148" rx="10" fill="url(#eclipseRing)" />
+
+    <!-- Stars / embers -->
+    <circle cx="58" cy="34" r="1.8" fill="#f8fafc" opacity="0.7" />
+    <circle cx="118" cy="112" r="2" fill="#fda4af" opacity="0.75" />
+    <circle cx="446" cy="38" r="2" fill="#c4b5fd" opacity="0.75" />
+    <circle cx="478" cy="96" r="1.8" fill="#f8fafc" opacity="0.65" />
+    <circle cx="412" cy="118" r="2.2" fill="#fb7185" opacity="0.6" />
+    <circle cx="174" cy="28" r="1.6" fill="#f8fafc" opacity="0.6" />
+
+    <!-- Eclipse sun -->
+    <circle cx="290" cy="74" r="46" fill="#fb7185" opacity="0.18" />
+    <circle cx="290" cy="74" r="36" fill="#09090d" stroke="#fb7185" stroke-width="3" />
+    <circle cx="290" cy="74" r="31" fill="#09090d" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1" />
+
+    <!-- Diagonal energy slashes -->
+    <path d="M 88 126 Q 268 18 462 28" fill="none" stroke="url(#slashGrad)" stroke-width="5" stroke-linecap="round" />
+    <path d="M 118 134 Q 282 34 446 44" fill="none" stroke="#fb7185" stroke-width="2.5" stroke-linecap="round" opacity="0.82" />
+    <path d="M 186 22 Q 290 88 398 130" fill="none" stroke="#818cf8" stroke-width="1.6" stroke-linecap="round" opacity="0.6" />
+  </g>
+
+  <!-- Category pill -->
+  <rect x="26" y="188" width="112" height="22" rx="11" fill="#881337" fill-opacity="0.72" stroke="#fb7185" stroke-opacity="0.5" />
+  <text x="82" y="203" text-anchor="middle" fill="#ffe4e6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">ACTION GAME</text>
+
+  <!-- Title & description -->
+  <text x="26" y="236" fill="#f8fafc" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="700">eclipse-blade</text>
+  <text x="26" y="260" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14">Hack-and-slash action game with procedural stereo audio</text>
+
+  <!-- Arrow hint -->
+  <text x="554" y="236" text-anchor="end" fill="#fb7185" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">&#8599;</text>
+</svg>
