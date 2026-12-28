@@ -56,7 +56,7 @@ I love turning ideas into **working web apps, digital tools, interactive learnin
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg" />
-  <img alt="Language usage across 7 public repositories" src="./assets/languages-dark.svg" width="100%" />
+  <img alt="Language usage across 17 public and private repositories" src="./assets/languages-dark.svg" width="100%" />
 </picture>
 
 <br /><br />
